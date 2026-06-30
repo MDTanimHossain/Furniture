@@ -140,12 +140,6 @@ ul,ol {
   padding-top: 20px;
   padding-bottom: 90px;
 }
-.inspirationImg {
-  transition: all 0.3s;
-}
-.inspirationImg:hover {
-  margin-top: -38px;
-}
 /* inspiration style css end */
 /* header style css start */
 /* header style css end */
