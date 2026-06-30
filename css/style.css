@@ -1,0 +1,151 @@
+/* all common style css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+h1,h2,h3,h4,h5,h6,p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul,ol {
+    list-style: none;
+}
+/* all common style css end */
+/* header style css start */
+#navbarSupportedContent{
+   padding-bottom: 38px;
+   padding-top: 43px;
+   justify-content: space-between;
+}
+#navbarSupportedContent ,img{
+   margin-right: 466px;
+}
+#navbarSupportedContent ,ul,li{
+    font-size: 14px;
+    font-weight: 600;
+    padding-left: 74px;
+}
+/* header style css end */
+/* banner style css start */
+#bannerPart{
+   background-image:url("/photo/bgimg.png");
+   height: 747px;
+}
+#pPart{
+    padding-top: 153px;
+    padding-bottom: 151px;
+}
+.pPartContent{
+    background-color: #DFE9F4;
+    margin-top: 153px;
+    margin-bottom: 151px;
+    padding-bottom: 41px;
+    padding-left: 45px;
+    padding-right: 39px;
+    padding-top: 37px;
+    border-radius: 10px;
+}
+.pPartContent span{
+    color: #111111;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+.pPartContent h1{
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 65px;
+    color: #054C73;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.pPartContent p{
+    color: #333333c9;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 39px;
+    padding-bottom: 30px;
+}
+.bannerbtn button{
+    height: 70px;
+    width: 229px;
+    border-radius: 50px;
+    background-color: #054C73;
+    color: white;
+    border: 0;
+}
+/* banner style css end */
+/* support style css start */
+#support {
+  background: #F2F5FF;
+  padding-top: 46px;
+  padding-bottom: 49px;
+}
+
+.serviceItem {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.serviceItem i {
+  font-size: 39px;
+}
+
+.serviceDetails h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.serviceDetails p {
+  font-size: 16px;
+  color: #33333387;
+  margin-top: 16px;
+}
+
+/* support style css end */
+/* inspiration style css start */
+#inspiration {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.sectionTitle {
+  color: #333333;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.sectionDesc {
+  color: rgba(51, 51, 51, 0.503);
+  font-size: 20px;
+}
+#inspiration .sectionDesc {
+  padding-top: 20px;
+  padding-bottom: 90px;
+}
+.inspirationImg {
+  transition: all 0.3s;
+}
+.inspirationImg:hover {
+  margin-top: -38px;
+}
+/* inspiration style css end */
+/* header style css start */
+/* header style css end */
